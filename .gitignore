@@ -1,0 +1,6 @@
+# local binaries and test media
+*.exe
+ffmpeg.zip
+ffmpeg-temp/
+*.mp4
+*.webm
