@@ -31,9 +31,9 @@ Se a página já usar `window.cv`, os comandos passam a ser `consoleVideo.*`.
 Requisitos: [Node.js](https://nodejs.org) e [FFmpeg](https://ffmpeg.org/download.html) (`ffmpeg` e `ffprobe`; o `ffplay` é opcional e dá o som). No Windows, os executáveis podem ficar na própria pasta do projeto.
 
 ```bash
-node console-video.cjs video.mp4            # caracteres coloridos
-node console-video.cjs video.mp4 --blocos   # blocos coloridos, mais resolução
-node console-video.cjs video.mp4 --ascii    # sem cor
+node console-cine.cjs video.mp4            # caracteres coloridos
+node console-cine.cjs video.mp4 --blocos   # blocos coloridos, mais resolução
+node console-cine.cjs video.mp4 --ascii    # sem cor
 ```
 
 Aperte `q` para sair. Para mais detalhe, aumente a janela ou diminua a fonte do terminal antes de rodar.
