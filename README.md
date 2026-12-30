@@ -45,7 +45,6 @@ Press `q` to quit. For more detail, enlarge the window or reduce the terminal fo
 - YouTube links do not work: use a file or a direct link (`.mp4`, `.webm`).
 - Links from another domain must allow CORS.
 - Pages with a strict CSP block the video. Use an `about:blank` tab.
-- The VS Code Debug Console has not been tested. Prefer the **Terminal** tab.
 
 ## License
 
