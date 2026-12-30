@@ -1,46 +1,52 @@
 # 🎬 console-cine
 
-Assista vídeos dentro do console, desenhados com **caracteres coloridos**.
-Um único arquivo, sem bibliotecas de JavaScript, que roda no DevTools do navegador e no terminal com Node.js (inclusive o integrado do VS Code).
+[Português](README.pt-BR.md)
 
-## No navegador
+Watch videos inside a console, drawn with **colored characters**.
+A single file with no JavaScript dependencies that runs in the browser DevTools and in a Node.js terminal.
 
-1. Abra o DevTools (`F12`) e vá na aba **Console**.
-2. Cole todo o conteúdo de `console-video.cjs` e aperte Enter.
-   Se o Chrome bloquear a colagem, digite `allow pasting` antes.
-3. Clique em **🎬 Escolher vídeo**, no canto da página.
+## Browser
 
-| Comando                      | O que faz                           |
-|---                           |---                                  |
-| `cv.pausar()` / `cv.tocar()` | pausa e continua                    |
-| `cv.pular(10)`               | avança 10 segundos (negativo volta) |
-| `cv.mudo()`                  | liga e desliga o som                |
-| `cv.modo("cor")`             | caracteres coloridos (padrão)       |
-| `cv.modo("ascii")`           | caracteres sem cor                  |
-| `cv.modo("imagem")`          | imagem real                         |
-| `cv.largura(600)`            | resolução, de 80 a 1200             |
-| `cv.fps(15)`                 | quadros por segundo, de 1 a 30      |
-| `cv.url("video.mp4")`        | toca um vídeo por link direto       |
-| `cv.abrir()`                 | escolhe outro arquivo               |
-| `cv.parar()`                 | encerra                             |
+1. Open DevTools (`F12`) and go to the **Console** tab.
+2. Paste the whole content of `console-cine.cjs` and press Enter.
+   If Chrome blocks pasting, type `allow pasting` first.
+3. Click **🎬 Choose video** in the corner of the page.
 
-Se a página já usar `window.cv`, os comandos passam a ser `consoleVideo.*`.
+| Command | What it does |
+|---|---|
+| `cv.play()` / `cv.pause()` | plays and pauses |
+| `cv.skip(10)` | skips 10 seconds (negative goes back) |
+| `cv.mute()` | toggles the sound |
+| `cv.mode("color")` | colored characters (default) |
+| `cv.mode("ascii")` | characters without color |
+| `cv.mode("image")` | the actual picture |
+| `cv.width(600)` | resolution, from 80 to 1200 |
+| `cv.fps(15)` | frames per second, from 1 to 30 |
+| `cv.url("video.mp4")` | plays a video from a direct link |
+| `cv.open()` | picks another file |
+| `cv.stop()` | shuts everything down |
 
-## No terminal
+If the page already uses `window.cv`, the commands become `consoleCine.*`.
 
-Requisitos: [Node.js](https://nodejs.org) e [FFmpeg](https://ffmpeg.org/download.html) (`ffmpeg` e `ffprobe`; o `ffplay` é opcional e dá o som). No Windows, os executáveis podem ficar na própria pasta do projeto.
+## Terminal
+
+Requirements: [Node.js](https://nodejs.org) and [FFmpeg](https://ffmpeg.org/download.html) (`ffmpeg` and `ffprobe`; `ffplay` is optional and adds sound). On Windows, the executables can sit in the project folder.
 
 ```bash
-node console-cine.cjs video.mp4            # caracteres coloridos
-node console-cine.cjs video.mp4 --blocos   # blocos coloridos, mais resolução
-node console-cine.cjs video.mp4 --ascii    # sem cor
+node console-cine.cjs video.mp4            # colored characters
+node console-cine.cjs video.mp4 --blocks   # colored blocks, more detail
+node console-cine.cjs video.mp4 --ascii    # no color
 ```
 
-Aperte `q` para sair. Para mais detalhe, aumente a janela ou diminua a fonte do terminal antes de rodar.
+Press `q` to quit. For more detail, enlarge the window or reduce the terminal font before running.
 
-## Limitações
+## Limitations
 
-- Links do YouTube não funcionam: use um arquivo ou link direto (`.mp4`, `.webm`).
-- Links de outro domínio precisam permitir CORS.
-- Páginas com CSP restritiva bloqueiam o vídeo. Use uma aba `about:blank`.
-- O Console de Depuração do VS Code não foi testado. Prefira a aba **Terminal**.
+- YouTube links do not work: use a file or a direct link (`.mp4`, `.webm`).
+- Links from another domain must allow CORS.
+- Pages with a strict CSP block the video. Use an `about:blank` tab.
+- The VS Code Debug Console has not been tested. Prefer the **Terminal** tab.
+
+## License
+
+[MIT](LICENSE)
